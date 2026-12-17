@@ -1,12 +1,8 @@
 ## Hi, I'm Mahdi
 
-Founder of **[MindZone](https://mindzone.tech)** · Dubai
+Cybersecurity specialist and software engineer in Dubai. Founder of **[MindZone](https://mindzone.tech)**, my one-person studio, where I design and build PingRoom and other apps.
 
-I'm a cybersecurity specialist and software engineer. I run MindZone, my own solo studio, where I build PingRoom and a few other apps. Everything else I make, from security tooling to agent infrastructure and reverse engineering, lives here under my own name.
-
-### Founder @ MindZone
-
-[MindZone](https://mindzone.tech) is my solo product studio in Dubai. Product, design, and engineering happen at the same desk, and small ideas get turned into apps people use every day.
+### Apps
 
 <table>
   <tr>
@@ -25,13 +21,9 @@ I'm a cybersecurity specialist and software engineer. I run MindZone, my own sol
   </tr>
 </table>
 
-| Product | What it is |
-|---|---|
-| [ProudU.AE](https://proudu.ae) | Free photo frames, branded posts, and wallpapers celebrating the UAE, in English and Arabic |
+**[ProudU.AE](https://proudu.ae)**: free photo frames, branded posts, and wallpapers celebrating the UAE, in English and Arabic.
 
-### Personal projects
-
-Open source, built on my own time.
+### Open source
 
 **Security research**
 
@@ -47,6 +39,7 @@ Open source, built on my own time.
 
 | Project | What it does |
 |---|---|
+| [MultiCodex](https://github.com/mahdi-salmanzade/MultiCodex) | Run several Codex accounts side by side on one Mac, each with its own app, icon, and sign-in |
 | [MCP Dubai](https://github.com/mahdi-salmanzade/MCP-Dubai) | Open-source MCP server that grounds AI agents in 11 UAE authorities, from the DLD and RTA to DEWA and MOHRE |
 | [hippo](https://github.com/mahdi-salmanzade/hippo) | A Go LLM client with a memory. Every provider, cost-aware, single binary |
 | [GrokForge](https://github.com/mahdi-salmanzade/GrokForge) | A fast, careful, open-source Grok CLI for real work in the terminal |
@@ -65,6 +58,5 @@ Open source, built on my own time.
 
 <p align="center">
   <a href="https://www.linkedin.com/in/mahdisalmanzade">LinkedIn</a> ·
-  <a href="https://x.com/mahdisphp">X @mahdisphp</a> ·
-  <a href="https://mindzone.tech">mindzone.tech</a>
+  <a href="https://x.com/int0w">X @int0w</a>
 </p>
