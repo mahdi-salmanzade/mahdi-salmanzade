@@ -42,7 +42,7 @@ Cybersecurity specialist and software engineer in Dubai. Founder of **[MindZone]
 | Project | What it does |
 |---|---|
 | [DonutDock](https://github.com/mahdi-salmanzade/DonutDock) | Swaps the Dock for a donut of apps in the corner of your screen. [Download](https://github.com/mahdi-salmanzade/DonutDock/releases/latest) or `brew install --cask mahdi-salmanzade/tap/donutdock` |
-| [AudioControl](https://github.com/mahdi-salmanzade/AudioControl) | A volume slider for every app on your Mac, plus one button to mute your mic everywhere. [Download](https://github.com/mahdi-salmanzade/AudioControl/releases/latest) |
+| [AudioControl](https://github.com/mahdi-salmanzade/AudioControl) | A volume slider for every app on your Mac, plus one button to mute your mic everywhere. [Download](https://github.com/mahdi-salmanzade/AudioControl/releases/latest) or `brew install --cask mahdi-salmanzade/tap/audiocontrol` |
 | [MultiCodex](https://github.com/mahdi-salmanzade/MultiCodex) | Run several Codex accounts side by side on one Mac, each with its own app, icon, and sign-in |
 | [BeatsBar](https://github.com/mahdi-salmanzade/BeatsBar) | Powerbeats Pro 2 battery and heart rate in the menu bar, plus a reverse-engineering of Apple's AACP protocol |
 | [OpenInTerminal](https://github.com/mahdi-salmanzade/OpenInTerminal) | Finder right-click actions that open folders in Terminal. Build from source for now |
